@@ -1,0 +1,42 @@
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.AccesoADatos\bin\Debug\CPSEBASMADRIZ.AccesoADatos.dll.config
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.AccesoADatos\bin\Debug\CPSEBASMADRIZ.AccesoADatos.dll
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.AccesoADatos\bin\Debug\CPSEBASMADRIZ.AccesoADatos.pdb
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.AccesoADatos\bin\Debug\CPSEBASMADRIZ.Abstracciones.dll
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.AccesoADatos\bin\Debug\EntityFramework.dll
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.AccesoADatos\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.AccesoADatos\bin\Debug\CPSEBASMADRIZ.Abstracciones.pdb
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.AccesoADatos\bin\Debug\EntityFramework.xml
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.AccesoADatos\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.AccesoADatos\obj\Debug\CasoPractico1.AccesoADatos.csproj.AssemblyReference.cache
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.AccesoADatos\obj\Debug\CasoPractico1.AccesoADatos.csproj.CoreCompileInputs.cache
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.AccesoADatos\obj\Debug\CasoPrac.B2743163.Up2Date
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.AccesoADatos\obj\Debug\CPSEBASMADRIZ.AccesoADatos.dll
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.AccesoADatos\obj\Debug\CPSEBASMADRIZ.AccesoADatos.pdb
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\CPSEBASMADRIZ.AccesoADatos.dll.config
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\CPSEBASMADRIZ.AccesoADatos.dll
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\CPSEBASMADRIZ.AccesoADatos.pdb
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\CPSEBASMADRIZ.Abstracciones.dll
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\EntityFramework.dll
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\CPSEBASMADRIZ.Abstracciones.pdb
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\EntityFramework.xml
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\obj\Debug\CasoPractico1.AccesoADatos.csproj.AssemblyReference.cache
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\obj\Debug\CasoPractico1.AccesoADatos.csproj.CoreCompileInputs.cache
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\obj\Debug\CasoPrac.B2743163.Up2Date
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\obj\Debug\CPSEBASMADRIZ.AccesoADatos.dll
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\obj\Debug\CPSEBASMADRIZ.AccesoADatos.pdb
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\CPSEBASMADRIZ.AccesoADatos.dll.config
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\CPSEBASMADRIZ.AccesoADatos.dll
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\CPSEBASMADRIZ.AccesoADatos.pdb
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\CPSEBASMADRIZ.Abstracciones.dll
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\EntityFramework.dll
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\CPSEBASMADRIZ.Abstracciones.pdb
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\EntityFramework.xml
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\obj\Debug\CasoPractico1.AccesoADatos.csproj.AssemblyReference.cache
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\obj\Debug\CasoPractico1.AccesoADatos.csproj.CoreCompileInputs.cache
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\obj\Debug\CasoPrac.B2743163.Up2Date
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\obj\Debug\CPSEBASMADRIZ.AccesoADatos.dll
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.AccesoADatos\obj\Debug\CPSEBASMADRIZ.AccesoADatos.pdb

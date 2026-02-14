@@ -1,0 +1,1602 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\controllers\\servicioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\controllers\\servicioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\controllers\\especialidadescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\controllers\\especialidadescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\controllers\\clinicascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\controllers\\clinicascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\controllers\\citascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\controllers\\citascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\views\\citas\\listarservicioscitas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\views\\citas\\listarservicioscitas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\views\\citas\\citasporcliente.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\views\\citas\\citasporcliente.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|c:\\users\\eliso\\desktop\\cursos cuatri 1\\casopractico1\\casopractico1\\casopractico1.ui\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\accesoadatos\\citas\\obtenercitasporidentificacion\\iobtenercitasporidentificacionad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\accesoadatos\\citas\\obtenercitasporidentificacion\\iobtenercitasporidentificacionad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.logicadenegocio\\citas\\obtenercitasporidln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|solutionrelative:casopractico1.logicadenegocio\\citas\\obtenercitasporidln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.logicadenegocio\\citas\\obtenercitasporidentificacion\\iobtenercitasporidentificacionln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|solutionrelative:casopractico1.logicadenegocio\\citas\\obtenercitasporidentificacion\\iobtenercitasporidentificacionln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.logicadenegocio\\citas\\obtenercitasporidentificacion\\obtenercitasporidentificacionln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|solutionrelative:casopractico1.logicadenegocio\\citas\\obtenercitasporidentificacion\\obtenercitasporidentificacionln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.accesoadatos\\citas\\obtenercitasporidentificacion\\obtenercitasporidentificacionad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\citas\\obtenercitasporidentificacion\\obtenercitasporidentificacionad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.logicadenegocio\\clinicas\\obtenerclinicasporid\\obtenerclinicasporidln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|solutionrelative:casopractico1.logicadenegocio\\clinicas\\obtenerclinicasporid\\obtenerclinicasporidln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\views\\servicios\\detallesservicios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\views\\servicios\\detallesservicios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\views\\servicios\\editarservicios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\views\\servicios\\editarservicios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\views\\servicios\\listarcitas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\views\\servicios\\listarcitas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\views\\servicios\\listarservicios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\views\\servicios\\listarservicios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\views\\citas\\detallescitas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\views\\citas\\detallescitas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\views\\clinicas\\detallesclinicas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\views\\clinicas\\detallesclinicas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\views\\citas\\crearcitas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\views\\citas\\crearcitas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\views\\clinicas\\listarclinicas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\views\\clinicas\\listarclinicas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.accesoadatos\\citas\\listarcitas\\listarcitasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\citas\\listarcitas\\listarcitasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.accesoadatos\\citas\\crearcitas\\crearcitasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\citas\\crearcitas\\crearcitasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\modelosparaui\\especialidadesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\modelosparaui\\especialidadesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\modelosparaui\\serviciosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\modelosparaui\\serviciosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\modelosparaui\\clinicasdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\modelosparaui\\clinicasdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\views\\servicios\\crearservicios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\views\\servicios\\crearservicios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\views\\especialidades\\listarespecialidades.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\views\\especialidades\\listarespecialidades.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\views\\especialidades\\eliminarespecialidades.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\views\\especialidades\\eliminarespecialidades.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\views\\especialidades\\editarespecialidades.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\views\\especialidades\\editarespecialidades.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\views\\especialidades\\detallesespecialidades.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\views\\especialidades\\detallesespecialidades.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\views\\especialidades\\crearespecialidades.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\views\\especialidades\\crearespecialidades.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\views\\clinicas\\crearclinicas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\views\\clinicas\\crearclinicas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\accesoadatos\\especialidades\\clinicas\\crearclinicas\\icrearclinicasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\accesoadatos\\especialidades\\clinicas\\crearclinicas\\icrearclinicasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.accesoadatos\\especialidades\\crearespecialidades\\crearespecialidadesad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\especialidades\\crearespecialidades\\crearespecialidadesad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.logicadenegocio\\clinicas\\crearclinicas\\crearclinicasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|solutionrelative:casopractico1.logicadenegocio\\clinicas\\crearclinicas\\crearclinicasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.logicadenegocio\\servicios\\crearservicios\\crearserviciosln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|solutionrelative:casopractico1.logicadenegocio\\servicios\\crearservicios\\crearserviciosln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\accesoadatos\\servicios\\actualizarservicios\\iactualizarserviciosad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\accesoadatos\\servicios\\actualizarservicios\\iactualizarserviciosad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\views\\clinicas\\eliminarclinicas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\views\\clinicas\\eliminarclinicas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\views\\clinicas\\editarclinicas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\views\\clinicas\\editarclinicas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.accesoadatos\\especialidades\\actualizarespecialidades\\actualizarespecialidadesad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\especialidades\\actualizarespecialidades\\actualizarespecialidadesad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.accesoadatos\\especialidades\\listarespecialidades\\listarespecialidadesad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\especialidades\\listarespecialidades\\listarespecialidadesad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.accesoadatos\\contexto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\contexto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.accesoadatos\\especialidades\\obtenerespecialidadesporid\\obtenerespecialidadesporidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\especialidades\\obtenerespecialidadesporid\\obtenerespecialidadesporidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.logicadenegocio\\especialidades\\actualizarespecialidades\\actualizarespecialidadesln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|solutionrelative:casopractico1.logicadenegocio\\especialidades\\actualizarespecialidades\\actualizarespecialidadesln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.logicadenegocio\\especialidades\\eliminarespecialidades\\eliminarespecialidadesln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|solutionrelative:casopractico1.logicadenegocio\\especialidades\\eliminarespecialidades\\eliminarespecialidadesln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\logicadenegocio\\citas\\listarcitas\\ilistarcitasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\logicadenegocio\\citas\\listarcitas\\ilistarcitasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.logicadenegocio\\especialidades\\obtenerespecialidadesporid\\obtenerespecialidadesporidln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|solutionrelative:casopractico1.logicadenegocio\\especialidades\\obtenerespecialidadesporid\\obtenerespecialidadesporidln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.logicadenegocio\\clinicas\\eliminarclinicas\\eliminarclinicasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|solutionrelative:casopractico1.logicadenegocio\\clinicas\\eliminarclinicas\\eliminarclinicasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.logicadenegocio\\clinicas\\actualizarclinicas\\actualizarclinicasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|solutionrelative:casopractico1.logicadenegocio\\clinicas\\actualizarclinicas\\actualizarclinicasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.logicadenegocio\\clinicas\\listarclinicas\\listarclinicasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|solutionrelative:casopractico1.logicadenegocio\\clinicas\\listarclinicas\\listarclinicasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.logicadenegocio\\especialidades\\crearespecialidades\\crearespecialidadesln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|solutionrelative:casopractico1.logicadenegocio\\especialidades\\crearespecialidades\\crearespecialidadesln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\logicadenegocio\\clinicas\\eliminarclinicas\\ieliminarclinicasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\logicadenegocio\\clinicas\\eliminarclinicas\\ieliminarclinicasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\logicadenegocio\\clinicas\\actualizarclinicas\\iactualizarclinicasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\logicadenegocio\\clinicas\\actualizarclinicas\\iactualizarclinicasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\logicadenegocio\\clinicas\\obtenerclinicasporid\\iobtenerclinicasporidln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\logicadenegocio\\clinicas\\obtenerclinicasporid\\iobtenerclinicasporidln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\logicadenegocio\\clinicas\\listarclinicas\\ilistarclinicasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\logicadenegocio\\clinicas\\listarclinicas\\ilistarclinicasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\logicadenegocio\\clinicas\\crearclinicas\\icrearclinicasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\logicadenegocio\\clinicas\\crearclinicas\\icrearclinicasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\logicadenegocio\\especialidades\\crearespecialidades\\icrearespecialidadesln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\logicadenegocio\\especialidades\\crearespecialidades\\icrearespecialidadesln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\logicadenegocio\\especialidades\\eliminarespecialidades\\ieliminarespecialidadesln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\logicadenegocio\\especialidades\\eliminarespecialidades\\ieliminarespecialidadesln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\logicadenegocio\\especialidades\\ctualizarespecialidades\\iactualizarespecialidadesln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\logicadenegocio\\especialidades\\ctualizarespecialidades\\iactualizarespecialidadesln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\logicadenegocio\\especialidades\\obtenerespecialidadesporid\\iobtenerespecialidadesporidln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\logicadenegocio\\especialidades\\obtenerespecialidadesporid\\iobtenerespecialidadesporidln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.accesoadatos\\especialidades\\clinicas\\eliminarclinicas\\eliminarclinicasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\especialidades\\clinicas\\eliminarclinicas\\eliminarclinicasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.accesoadatos\\especialidades\\clinicas\\actualizarclinicas\\actualizarclinicasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\especialidades\\clinicas\\actualizarclinicas\\actualizarclinicasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\accesoadatos\\especialidades\\actualizarclinicas\\iactualizarclinicasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\accesoadatos\\especialidades\\actualizarclinicas\\iactualizarclinicasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.accesoadatos\\especialidades\\clinicas\\obtenerclinicasporid\\obtenerclinicasporidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\especialidades\\clinicas\\obtenerclinicasporid\\obtenerclinicasporidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\accesoadatos\\especialidades\\clinicas\\obtenerclinicasporid\\iobtenerclinicasporidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\accesoadatos\\especialidades\\clinicas\\obtenerclinicasporid\\iobtenerclinicasporidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.accesoadatos\\especialidades\\clinicas\\listarclinicas\\listarclinicasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\especialidades\\clinicas\\listarclinicas\\listarclinicasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\accesoadatos\\especialidades\\clinicas\\listarclinicas\\ilistarclinicasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\accesoadatos\\especialidades\\clinicas\\listarclinicas\\ilistarclinicasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.accesoadatos\\especialidades\\clinicas\\crearclinicas\\crearclinicasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\especialidades\\clinicas\\crearclinicas\\crearclinicasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.accesoadatos\\especialidades\\eliminarespecialidades\\eliminarespecialidadesad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\especialidades\\eliminarespecialidades\\eliminarespecialidadesad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\accesoadatos\\especialidades\\eliminarespecialidades\\ieliminarespecialidadesad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\accesoadatos\\especialidades\\eliminarespecialidades\\ieliminarespecialidadesad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\accesoadatos\\especialidades\\actualizarespecialidades\\iactualizarespecialidadesad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\accesoadatos\\especialidades\\actualizarespecialidades\\iactualizarespecialidadesad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\accesoadatos\\especialidades\\clinicas\\eliminarclinicas\\ieliminarclinicasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\accesoadatos\\especialidades\\clinicas\\eliminarclinicas\\ieliminarclinicasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\accesoadatos\\especialidades\\obtenerespecialidadesporid\\iobtenerespecialidadesporidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\accesoadatos\\especialidades\\obtenerespecialidadesporid\\iobtenerespecialidadesporidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\logicadenegocio\\citas\\crearcitas\\icrearcitasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\logicadenegocio\\citas\\crearcitas\\icrearcitasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\accesoadatos\\especialidades\\crearespecialidades\\icrearespecialidadesad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\accesoadatos\\especialidades\\crearespecialidades\\icrearespecialidadesad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.accesoadatos\\modelos\\clinicasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\modelos\\clinicasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.accesoadatos\\modelos\\especialidadesad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\modelos\\especialidadesad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.logicadenegocio\\general\\fecha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|solutionrelative:casopractico1.logicadenegocio\\general\\fecha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.logicadenegocio\\citas\\listarservicioscitas\\listarservicioscitasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|solutionrelative:casopractico1.logicadenegocio\\citas\\listarservicioscitas\\listarservicioscitasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.logicadenegocio\\citas\\listarcitas\\listarcitasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|solutionrelative:casopractico1.logicadenegocio\\citas\\listarcitas\\listarcitasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.logicadenegocio\\citas\\crearcitas\\crearcitasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|solutionrelative:casopractico1.logicadenegocio\\citas\\crearcitas\\crearcitasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.accesoadatos\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.accesoadatos\\modelos\\serviciosad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\modelos\\serviciosad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.accesoadatos\\modelos\\citasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\modelos\\citasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\logicadenegocio\\citas\\listarservicioscitas\\ilistarservicioscitasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\logicadenegocio\\citas\\listarservicioscitas\\ilistarservicioscitasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.accesoadatos\\servicios\\obtenerserviciosporid\\obtenerserviciosporidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\servicios\\obtenerserviciosporid\\obtenerserviciosporidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.accesoadatos\\servicios\\actualizarservicios\\actualizarserviciosad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\servicios\\actualizarservicios\\actualizarserviciosad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.ui\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ListarServiciosCitas.cshtml",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Citas\\ListarServiciosCitas.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Views\\Citas\\ListarServiciosCitas.cshtml",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Citas\\ListarServiciosCitas.cshtml",
+              "RelativeToolTip": "CasoPractico1.UI\\Views\\Citas\\ListarServiciosCitas.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAQwH8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-11T03:03:04.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CitasController.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Controllers\\CitasController.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Controllers\\CitasController.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Controllers\\CitasController.cs",
+              "RelativeToolTip": "CasoPractico1.UI\\Controllers\\CitasController.cs",
+              "ViewState": "AgIAAKwAAAAAAAAAAADwv8IAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T22:34:43.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClinicasController.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Controllers\\ClinicasController.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Controllers\\ClinicasController.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Controllers\\ClinicasController.cs",
+              "RelativeToolTip": "CasoPractico1.UI\\Controllers\\ClinicasController.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAwwCIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T15:10:31.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EspecialidadesController.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Controllers\\EspecialidadesController.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Controllers\\EspecialidadesController.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Controllers\\EspecialidadesController.cs",
+              "RelativeToolTip": "CasoPractico1.UI\\Controllers\\EspecialidadesController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAGMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T05:26:10.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CasoPractico1.UI\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T03:03:35.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ServiciosController.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Controllers\\ServiciosController.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Controllers\\ServiciosController.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Controllers\\ServiciosController.cs",
+              "RelativeToolTip": "CasoPractico1.UI\\Controllers\\ServiciosController.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAcwEIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T18:34:34.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CitasPorCliente.cshtml",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Citas\\CitasPorCliente.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Views\\Citas\\CitasPorCliente.cshtml",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Citas\\CitasPorCliente.cshtml",
+              "RelativeToolTip": "CasoPractico1.UI\\Views\\Citas\\CitasPorCliente.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T20:38:07.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CasoPractico1.UI\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-08T22:53:30.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IObtenerCitasPorIdentificacionAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\AccesoADatos\\Citas\\ObtenerCitasPorIdentificacion\\IObtenerCitasPorIdentificacionAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\AccesoADatos\\Citas\\ObtenerCitasPorIdentificacion\\IObtenerCitasPorIdentificacionAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\AccesoADatos\\Citas\\ObtenerCitasPorIdentificacion\\IObtenerCitasPorIdentificacionAD.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\AccesoADatos\\Citas\\ObtenerCitasPorIdentificacion\\IObtenerCitasPorIdentificacionAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T20:30:05.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ObtenerCitasPorIdLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Citas\\ObtenerCitasPorIdLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.LogicaDeNegocio\\Citas\\ObtenerCitasPorIdLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Citas\\ObtenerCitasPorIdLN.cs",
+              "RelativeToolTip": "CasoPractico1.LogicaDeNegocio\\Citas\\ObtenerCitasPorIdLN.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T01:21:58.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IObtenerCitasPorIdentificacionLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Citas\\ObtenerCitasPorIdentificacion\\IObtenerCitasPorIdentificacionLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.LogicaDeNegocio\\Citas\\ObtenerCitasPorIdentificacion\\IObtenerCitasPorIdentificacionLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Citas\\ObtenerCitasPorIdentificacion\\IObtenerCitasPorIdentificacionLN.cs",
+              "RelativeToolTip": "CasoPractico1.LogicaDeNegocio\\Citas\\ObtenerCitasPorIdentificacion\\IObtenerCitasPorIdentificacionLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T20:35:49.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ObtenerCitasPorIdentificacionLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Citas\\ObtenerCitasPorIdentificacion\\ObtenerCitasPorIdentificacionLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.LogicaDeNegocio\\Citas\\ObtenerCitasPorIdentificacion\\ObtenerCitasPorIdentificacionLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Citas\\ObtenerCitasPorIdentificacion\\ObtenerCitasPorIdentificacionLN.cs",
+              "RelativeToolTip": "CasoPractico1.LogicaDeNegocio\\Citas\\ObtenerCitasPorIdentificacion\\ObtenerCitasPorIdentificacionLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T20:25:36.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ObtenerCitasPorIdentificacionAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Citas\\ObtenerCitasPorIdentificacion\\ObtenerCitasPorIdentificacionAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Citas\\ObtenerCitasPorIdentificacion\\ObtenerCitasPorIdentificacionAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Citas\\ObtenerCitasPorIdentificacion\\ObtenerCitasPorIdentificacionAD.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Citas\\ObtenerCitasPorIdentificacion\\ObtenerCitasPorIdentificacionAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T20:17:56.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ObtenerClinicasPorIdLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Clinicas\\ObtenerClinicasPorId\\ObtenerClinicasPorIdLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.LogicaDeNegocio\\Clinicas\\ObtenerClinicasPorId\\ObtenerClinicasPorIdLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Clinicas\\ObtenerClinicasPorId\\ObtenerClinicasPorIdLN.cs",
+              "RelativeToolTip": "CasoPractico1.LogicaDeNegocio\\Clinicas\\ObtenerClinicasPorId\\ObtenerClinicasPorIdLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T05:20:50.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DetallesServicios.cshtml",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Servicios\\DetallesServicios.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Views\\Servicios\\DetallesServicios.cshtml",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Servicios\\DetallesServicios.cshtml",
+              "RelativeToolTip": "CasoPractico1.UI\\Views\\Servicios\\DetallesServicios.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T19:58:08.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EditarServicios.cshtml",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Servicios\\EditarServicios.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Views\\Servicios\\EditarServicios.cshtml",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Servicios\\EditarServicios.cshtml",
+              "RelativeToolTip": "CasoPractico1.UI\\Views\\Servicios\\EditarServicios.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T19:58:12.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ListarCitas.cshtml",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Servicios\\ListarCitas.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Views\\Servicios\\ListarCitas.cshtml",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Servicios\\ListarCitas.cshtml",
+              "RelativeToolTip": "CasoPractico1.UI\\Views\\Servicios\\ListarCitas.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T18:48:31.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ListarServicios.cshtml",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Servicios\\ListarServicios.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Views\\Servicios\\ListarServicios.cshtml",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Servicios\\ListarServicios.cshtml",
+              "RelativeToolTip": "CasoPractico1.UI\\Views\\Servicios\\ListarServicios.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T18:30:19.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DetallesCitas.cshtml",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Citas\\DetallesCitas.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Views\\Citas\\DetallesCitas.cshtml",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Citas\\DetallesCitas.cshtml",
+              "RelativeToolTip": "CasoPractico1.UI\\Views\\Citas\\DetallesCitas.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T20:41:54.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DetallesClinicas.cshtml",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Clinicas\\DetallesClinicas.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Views\\Clinicas\\DetallesClinicas.cshtml",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Clinicas\\DetallesClinicas.cshtml",
+              "RelativeToolTip": "CasoPractico1.UI\\Views\\Clinicas\\DetallesClinicas.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T17:17:37.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CrearCitas.cshtml",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Citas\\CrearCitas.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Views\\Citas\\CrearCitas.cshtml",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Citas\\CrearCitas.cshtml",
+              "RelativeToolTip": "CasoPractico1.UI\\Views\\Citas\\CrearCitas.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-11T03:02:54.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ListarClinicas.cshtml",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Clinicas\\ListarClinicas.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Views\\Clinicas\\ListarClinicas.cshtml",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Clinicas\\ListarClinicas.cshtml",
+              "RelativeToolTip": "CasoPractico1.UI\\Views\\Clinicas\\ListarClinicas.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T17:16:33.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ClinicasDTO.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\ModelosParaUI\\ClinicasDTO.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\ModelosParaUI\\ClinicasDTO.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\ModelosParaUI\\ClinicasDTO.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\ModelosParaUI\\ClinicasDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T02:04:28.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "CasoPractico1.UI\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T17:00:49.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "CasoPractico1.UI\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T19:58:30.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EspecialidadesDTO.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\ModelosParaUI\\EspecialidadesDTO.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\ModelosParaUI\\EspecialidadesDTO.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\ModelosParaUI\\EspecialidadesDTO.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\ModelosParaUI\\EspecialidadesDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T02:03:52.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ServiciosDTO.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\ModelosParaUI\\ServiciosDTO.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\ModelosParaUI\\ServiciosDTO.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\ModelosParaUI\\ServiciosDTO.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\ModelosParaUI\\ServiciosDTO.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAqwBgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T17:33:56.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CrearCitasAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Citas\\CrearCitas\\CrearCitasAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Citas\\CrearCitas\\CrearCitasAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Citas\\CrearCitas\\CrearCitasAD.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Citas\\CrearCitas\\CrearCitasAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T22:34:43.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ListarCitasAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Citas\\ListarCitas\\ListarCitasAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Citas\\ListarCitas\\ListarCitasAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Citas\\ListarCitas\\ListarCitasAD.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Citas\\ListarCitas\\ListarCitasAD.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAewB4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T22:34:44.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ListarEspecialidades.cshtml",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Especialidades\\ListarEspecialidades.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Views\\Especialidades\\ListarEspecialidades.cshtml",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Especialidades\\ListarEspecialidades.cshtml",
+              "RelativeToolTip": "CasoPractico1.UI\\Views\\Especialidades\\ListarEspecialidades.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T15:17:49.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "EliminarEspecialidades.cshtml",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Especialidades\\EliminarEspecialidades.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Views\\Especialidades\\EliminarEspecialidades.cshtml",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Especialidades\\EliminarEspecialidades.cshtml",
+              "RelativeToolTip": "CasoPractico1.UI\\Views\\Especialidades\\EliminarEspecialidades.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T16:10:59.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "EditarEspecialidades.cshtml",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Especialidades\\EditarEspecialidades.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Views\\Especialidades\\EditarEspecialidades.cshtml",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Especialidades\\EditarEspecialidades.cshtml",
+              "RelativeToolTip": "CasoPractico1.UI\\Views\\Especialidades\\EditarEspecialidades.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T16:10:05.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Views\\Home\\Contact.cshtml",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "CasoPractico1.UI\\Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T17:00:41.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CrearServicios.cshtml",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Servicios\\CrearServicios.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Views\\Servicios\\CrearServicios.cshtml",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Servicios\\CrearServicios.cshtml",
+              "RelativeToolTip": "CasoPractico1.UI\\Views\\Servicios\\CrearServicios.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T19:06:36.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DetallesEspecialidades.cshtml",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Especialidades\\DetallesEspecialidades.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Views\\Especialidades\\DetallesEspecialidades.cshtml",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Especialidades\\DetallesEspecialidades.cshtml",
+              "RelativeToolTip": "CasoPractico1.UI\\Views\\Especialidades\\DetallesEspecialidades.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T16:09:16.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CrearEspecialidades.cshtml",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Especialidades\\CrearEspecialidades.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Views\\Especialidades\\CrearEspecialidades.cshtml",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Especialidades\\CrearEspecialidades.cshtml",
+              "RelativeToolTip": "CasoPractico1.UI\\Views\\Especialidades\\CrearEspecialidades.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T15:21:16.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CrearClinicas.cshtml",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Clinicas\\CrearClinicas.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Views\\Clinicas\\CrearClinicas.cshtml",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Clinicas\\CrearClinicas.cshtml",
+              "RelativeToolTip": "CasoPractico1.UI\\Views\\Clinicas\\CrearClinicas.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T19:06:15.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CrearClinicasLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Clinicas\\CrearClinicas\\CrearClinicasLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.LogicaDeNegocio\\Clinicas\\CrearClinicas\\CrearClinicasLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Clinicas\\CrearClinicas\\CrearClinicasLN.cs",
+              "RelativeToolTip": "CasoPractico1.LogicaDeNegocio\\Clinicas\\CrearClinicas\\CrearClinicasLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T05:18:40.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "CrearServiciosLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Servicios\\CrearServicios\\CrearServiciosLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.LogicaDeNegocio\\Servicios\\CrearServicios\\CrearServiciosLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Servicios\\CrearServicios\\CrearServiciosLN.cs",
+              "RelativeToolTip": "CasoPractico1.LogicaDeNegocio\\Servicios\\CrearServicios\\CrearServiciosLN.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T19:03:58.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CrearEspecialidadesAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Especialidades\\CrearEspecialidades\\CrearEspecialidadesAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Especialidades\\CrearEspecialidades\\CrearEspecialidadesAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Especialidades\\CrearEspecialidades\\CrearEspecialidadesAD.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Especialidades\\CrearEspecialidades\\CrearEspecialidadesAD.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T03:56:34.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ICrearClinicasAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\Clinicas\\CrearClinicas\\ICrearClinicasAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\Clinicas\\CrearClinicas\\ICrearClinicasAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\Clinicas\\CrearClinicas\\ICrearClinicasAD.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\Clinicas\\CrearClinicas\\ICrearClinicasAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T02:37:06.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Web.config",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Web.config",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Web.config",
+              "RelativeToolTip": "CasoPractico1.UI\\Web.config",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-02-08T22:34:44.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IActualizarServiciosAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\AccesoADatos\\Servicios\\ActualizarServicios\\IActualizarServiciosAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\AccesoADatos\\Servicios\\ActualizarServicios\\IActualizarServiciosAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\AccesoADatos\\Servicios\\ActualizarServicios\\IActualizarServiciosAD.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\AccesoADatos\\Servicios\\ActualizarServicios\\IActualizarServiciosAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T01:44:45.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "EditarClinicas.cshtml",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Clinicas\\EditarClinicas.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Views\\Clinicas\\EditarClinicas.cshtml",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Clinicas\\EditarClinicas.cshtml",
+              "RelativeToolTip": "CasoPractico1.UI\\Views\\Clinicas\\EditarClinicas.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAmwCgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T17:18:14.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "EliminarClinicas.cshtml",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Clinicas\\EliminarClinicas.cshtml",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Views\\Clinicas\\EliminarClinicas.cshtml",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Clinicas\\EliminarClinicas.cshtml",
+              "RelativeToolTip": "CasoPractico1.UI\\Views\\Clinicas\\EliminarClinicas.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T17:18:41.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Web.config",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Views\\Web.config",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Views\\Web.config",
+              "RelativeToolTip": "CasoPractico1.UI\\Views\\Web.config",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-02-12T17:00:51.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ActualizarEspecialidadesAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Especialidades\\ActualizarEspecialidades\\ActualizarEspecialidadesAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Especialidades\\ActualizarEspecialidades\\ActualizarEspecialidadesAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Especialidades\\ActualizarEspecialidades\\ActualizarEspecialidadesAD.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Especialidades\\ActualizarEspecialidades\\ActualizarEspecialidadesAD.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:00:15.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ListarEspecialidadesAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Especialidades\\ListarEspecialidades\\ListarEspecialidadesAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Especialidades\\ListarEspecialidades\\ListarEspecialidadesAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Especialidades\\ListarEspecialidades\\ListarEspecialidadesAD.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Especialidades\\ListarEspecialidades\\ListarEspecialidadesAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T03:58:14.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Contexto.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Contexto.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Contexto.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Contexto.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Contexto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T22:34:43.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ObtenerEspecialidadesPorIdAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Especialidades\\ObtenerEspecialidadesPorId\\ObtenerEspecialidadesPorIdAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Especialidades\\ObtenerEspecialidadesPorId\\ObtenerEspecialidadesPorIdAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Especialidades\\ObtenerEspecialidadesPorId\\ObtenerEspecialidadesPorIdAD.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Especialidades\\ObtenerEspecialidadesPorId\\ObtenerEspecialidadesPorIdAD.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T03:59:12.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ActualizarEspecialidadesLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Especialidades\\ActualizarEspecialidades\\ActualizarEspecialidadesLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.LogicaDeNegocio\\Especialidades\\ActualizarEspecialidades\\ActualizarEspecialidadesLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Especialidades\\ActualizarEspecialidades\\ActualizarEspecialidadesLN.cs",
+              "RelativeToolTip": "CasoPractico1.LogicaDeNegocio\\Especialidades\\ActualizarEspecialidades\\ActualizarEspecialidadesLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T05:15:36.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "EliminarEspecialidadesLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Especialidades\\EliminarEspecialidades\\EliminarEspecialidadesLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.LogicaDeNegocio\\Especialidades\\EliminarEspecialidades\\EliminarEspecialidadesLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Especialidades\\EliminarEspecialidades\\EliminarEspecialidadesLN.cs",
+              "RelativeToolTip": "CasoPractico1.LogicaDeNegocio\\Especialidades\\EliminarEspecialidades\\EliminarEspecialidadesLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T05:16:49.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "IListarCitasLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Citas\\ListarCitas\\IListarCitasLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Citas\\ListarCitas\\IListarCitasLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Citas\\ListarCitas\\IListarCitasLN.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Citas\\ListarCitas\\IListarCitasLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T22:34:44.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "ObtenerEspecialidadesPorIdLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Especialidades\\ObtenerEspecialidadesPorId\\ObtenerEspecialidadesPorIdLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.LogicaDeNegocio\\Especialidades\\ObtenerEspecialidadesPorId\\ObtenerEspecialidadesPorIdLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Especialidades\\ObtenerEspecialidadesPorId\\ObtenerEspecialidadesPorIdLN.cs",
+              "RelativeToolTip": "CasoPractico1.LogicaDeNegocio\\Especialidades\\ObtenerEspecialidadesPorId\\ObtenerEspecialidadesPorIdLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T05:14:32.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "EliminarClinicasLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Clinicas\\EliminarClinicas\\EliminarClinicasLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.LogicaDeNegocio\\Clinicas\\EliminarClinicas\\EliminarClinicasLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Clinicas\\EliminarClinicas\\EliminarClinicasLN.cs",
+              "RelativeToolTip": "CasoPractico1.LogicaDeNegocio\\Clinicas\\EliminarClinicas\\EliminarClinicasLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T05:22:52.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ActualizarClinicasLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Clinicas\\ActualizarClinicas\\ActualizarClinicasLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.LogicaDeNegocio\\Clinicas\\ActualizarClinicas\\ActualizarClinicasLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Clinicas\\ActualizarClinicas\\ActualizarClinicasLN.cs",
+              "RelativeToolTip": "CasoPractico1.LogicaDeNegocio\\Clinicas\\ActualizarClinicas\\ActualizarClinicasLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T05:21:46.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "ListarClinicasLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Clinicas\\ListarClinicas\\ListarClinicasLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.LogicaDeNegocio\\Clinicas\\ListarClinicas\\ListarClinicasLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Clinicas\\ListarClinicas\\ListarClinicasLN.cs",
+              "RelativeToolTip": "CasoPractico1.LogicaDeNegocio\\Clinicas\\ListarClinicas\\ListarClinicasLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T05:19:37.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "CrearEspecialidadesLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Especialidades\\CrearEspecialidades\\CrearEspecialidadesLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.LogicaDeNegocio\\Especialidades\\CrearEspecialidades\\CrearEspecialidadesLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Especialidades\\CrearEspecialidades\\CrearEspecialidadesLN.cs",
+              "RelativeToolTip": "CasoPractico1.LogicaDeNegocio\\Especialidades\\CrearEspecialidades\\CrearEspecialidadesLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T05:03:13.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "IEliminarClinicasLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Clinicas\\EliminarClinicas\\IEliminarClinicasLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Clinicas\\EliminarClinicas\\IEliminarClinicasLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Clinicas\\EliminarClinicas\\IEliminarClinicasLN.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Clinicas\\EliminarClinicas\\IEliminarClinicasLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:56:02.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "IActualizarClinicasLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Clinicas\\ActualizarClinicas\\IActualizarClinicasLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Clinicas\\ActualizarClinicas\\IActualizarClinicasLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Clinicas\\ActualizarClinicas\\IActualizarClinicasLN.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Clinicas\\ActualizarClinicas\\IActualizarClinicasLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:51:37.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "IObtenerClinicasPorIdLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Clinicas\\ObtenerClinicasPorId\\IObtenerClinicasPorIdLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Clinicas\\ObtenerClinicasPorId\\IObtenerClinicasPorIdLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Clinicas\\ObtenerClinicasPorId\\IObtenerClinicasPorIdLN.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Clinicas\\ObtenerClinicasPorId\\IObtenerClinicasPorIdLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:50:24.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "IListarClinicasLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Clinicas\\ListarClinicas\\IListarClinicasLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Clinicas\\ListarClinicas\\IListarClinicasLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Clinicas\\ListarClinicas\\IListarClinicasLN.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Clinicas\\ListarClinicas\\IListarClinicasLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:49:08.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "ICrearClinicasLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Clinicas\\crearClinicas\\ICrearClinicasLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Clinicas\\crearClinicas\\ICrearClinicasLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Clinicas\\crearClinicas\\ICrearClinicasLN.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Clinicas\\crearClinicas\\ICrearClinicasLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:47:56.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "IEliminarEspecialidadesLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Especialidades\\EliminarEspecialidades\\IEliminarEspecialidadesLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Especialidades\\EliminarEspecialidades\\IEliminarEspecialidadesLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Especialidades\\EliminarEspecialidades\\IEliminarEspecialidadesLN.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Especialidades\\EliminarEspecialidades\\IEliminarEspecialidadesLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:43:47.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "IActualizarEspecialidadesLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Especialidades\\ctualizarEspecialidades\\IActualizarEspecialidadesLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Especialidades\\ctualizarEspecialidades\\IActualizarEspecialidadesLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Especialidades\\ctualizarEspecialidades\\IActualizarEspecialidadesLN.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Especialidades\\ctualizarEspecialidades\\IActualizarEspecialidadesLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:42:40.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "IObtenerEspecialidadesPorIdLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Especialidades\\ObtenerEspecialidadesPorId\\IObtenerEspecialidadesPorIdLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Especialidades\\ObtenerEspecialidadesPorId\\IObtenerEspecialidadesPorIdLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Especialidades\\ObtenerEspecialidadesPorId\\IObtenerEspecialidadesPorIdLN.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Especialidades\\ObtenerEspecialidadesPorId\\IObtenerEspecialidadesPorIdLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:41:25.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "ICrearEspecialidadesLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Especialidades\\CrearEspecialidades\\ICrearEspecialidadesLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Especialidades\\CrearEspecialidades\\ICrearEspecialidadesLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Especialidades\\CrearEspecialidades\\ICrearEspecialidadesLN.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Especialidades\\CrearEspecialidades\\ICrearEspecialidadesLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:38:32.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "EliminarClinicasAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Especialidades\\Clinicas\\EliminarClinicas\\EliminarClinicasAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Especialidades\\Clinicas\\EliminarClinicas\\EliminarClinicasAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Especialidades\\Clinicas\\EliminarClinicas\\EliminarClinicasAD.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Especialidades\\Clinicas\\EliminarClinicas\\EliminarClinicasAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:33:36.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "ActualizarClinicasAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Especialidades\\Clinicas\\ActualizarClinicas\\ActualizarClinicasAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Especialidades\\Clinicas\\ActualizarClinicas\\ActualizarClinicasAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Especialidades\\Clinicas\\ActualizarClinicas\\ActualizarClinicasAD.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Especialidades\\Clinicas\\ActualizarClinicas\\ActualizarClinicasAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:30:30.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "ObtenerClinicasPorIdAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Especialidades\\Clinicas\\obtenerClinicasPorId\\ObtenerClinicasPorIdAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Especialidades\\Clinicas\\obtenerClinicasPorId\\ObtenerClinicasPorIdAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Especialidades\\Clinicas\\obtenerClinicasPorId\\ObtenerClinicasPorIdAD.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Especialidades\\Clinicas\\obtenerClinicasPorId\\ObtenerClinicasPorIdAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:28:20.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "ListarClinicasAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Especialidades\\Clinicas\\ListarClinicas\\ListarClinicasAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Especialidades\\Clinicas\\ListarClinicas\\ListarClinicasAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Especialidades\\Clinicas\\ListarClinicas\\ListarClinicasAD.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Especialidades\\Clinicas\\ListarClinicas\\ListarClinicasAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:23:20.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "CrearClinicasAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Especialidades\\Clinicas\\CrearClinicas\\CrearClinicasAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Especialidades\\Clinicas\\CrearClinicas\\CrearClinicasAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Especialidades\\Clinicas\\CrearClinicas\\CrearClinicasAD.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Especialidades\\Clinicas\\CrearClinicas\\CrearClinicasAD.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:18:55.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "IActualizarClinicasAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\ActualizarClinicas\\IActualizarClinicasAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\ActualizarClinicas\\IActualizarClinicasAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\ActualizarClinicas\\IActualizarClinicasAD.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\ActualizarClinicas\\IActualizarClinicasAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T03:45:30.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "EliminarEspecialidadesAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Especialidades\\EliminarEspecialidades\\EliminarEspecialidadesAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Especialidades\\EliminarEspecialidades\\EliminarEspecialidadesAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Especialidades\\EliminarEspecialidades\\EliminarEspecialidadesAD.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Especialidades\\EliminarEspecialidades\\EliminarEspecialidadesAD.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:07:19.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "IObtenerClinicasPorIdAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\Clinicas\\ObtenerClinicasPorId\\IObtenerClinicasPorIdAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\Clinicas\\ObtenerClinicasPorId\\IObtenerClinicasPorIdAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\Clinicas\\ObtenerClinicasPorId\\IObtenerClinicasPorIdAD.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\Clinicas\\ObtenerClinicasPorId\\IObtenerClinicasPorIdAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T03:35:15.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "IListarClinicasAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\Clinicas\\ListarClinicas\\IListarClinicasAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\Clinicas\\ListarClinicas\\IListarClinicasAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\Clinicas\\ListarClinicas\\IListarClinicasAD.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\Clinicas\\ListarClinicas\\IListarClinicasAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T03:32:50.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "IEliminarEspecialidadesAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\EliminarEspecialidades\\IEliminarEspecialidadesAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\EliminarEspecialidades\\IEliminarEspecialidadesAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\EliminarEspecialidades\\IEliminarEspecialidadesAD.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\EliminarEspecialidades\\IEliminarEspecialidadesAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T02:32:42.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "IActualizarEspecialidadesAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\ActualizarEspecialidades\\IActualizarEspecialidadesAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\ActualizarEspecialidades\\IActualizarEspecialidadesAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\ActualizarEspecialidades\\IActualizarEspecialidadesAD.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\ActualizarEspecialidades\\IActualizarEspecialidadesAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T02:29:26.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "IEliminarClinicasAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\Clinicas\\EliminarClinicas\\IEliminarClinicasAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\Clinicas\\EliminarClinicas\\IEliminarClinicasAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\Clinicas\\EliminarClinicas\\IEliminarClinicasAD.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\Clinicas\\EliminarClinicas\\IEliminarClinicasAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T03:51:38.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "IObtenerEspecialidadesPorIdAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\ObtenerEspecialidadesPorId\\IObtenerEspecialidadesPorIdAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\ObtenerEspecialidadesPorId\\IObtenerEspecialidadesPorIdAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\ObtenerEspecialidadesPorId\\IObtenerEspecialidadesPorIdAD.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\ObtenerEspecialidadesPorId\\IObtenerEspecialidadesPorIdAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T02:26:13.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "ICrearEspecialidadesAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\CrearEspecialidades\\ICrearEspecialidadesAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\CrearEspecialidades\\ICrearEspecialidadesAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\CrearEspecialidades\\ICrearEspecialidadesAD.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\AccesoADatos\\Especialidades\\CrearEspecialidades\\ICrearEspecialidadesAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T02:09:39.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "ClinicasAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Modelos\\ClinicasAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Modelos\\ClinicasAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Modelos\\ClinicasAD.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Modelos\\ClinicasAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T02:02:38.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "ICrearCitasLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Citas\\CrearCitas\\ICrearCitasLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Citas\\CrearCitas\\ICrearCitasLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Citas\\CrearCitas\\ICrearCitasLN.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Citas\\CrearCitas\\ICrearCitasLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T22:34:43.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "EspecialidadesAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Modelos\\EspecialidadesAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Modelos\\EspecialidadesAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Modelos\\EspecialidadesAD.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Modelos\\EspecialidadesAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T02:01:23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\App_Start\\RouteConfig.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "CasoPractico1.UI\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T22:34:44.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "FilterConfig.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\App_Start\\FilterConfig.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\App_Start\\FilterConfig.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\App_Start\\FilterConfig.cs",
+              "RelativeToolTip": "CasoPractico1.UI\\App_Start\\FilterConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T22:34:44.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "BundleConfig.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\App_Start\\BundleConfig.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\App_Start\\BundleConfig.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\App_Start\\BundleConfig.cs",
+              "RelativeToolTip": "CasoPractico1.UI\\App_Start\\BundleConfig.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T22:34:44.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "Fecha.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\General\\Fecha.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.LogicaDeNegocio\\General\\Fecha.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\General\\Fecha.cs",
+              "RelativeToolTip": "CasoPractico1.LogicaDeNegocio\\General\\Fecha.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T01:22:08.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "CrearCitasLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Citas\\CrearCitas\\CrearCitasLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.LogicaDeNegocio\\Citas\\CrearCitas\\CrearCitasLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Citas\\CrearCitas\\CrearCitasLN.cs",
+              "RelativeToolTip": "CasoPractico1.LogicaDeNegocio\\Citas\\CrearCitas\\CrearCitasLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T01:21:42.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\App.config",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\App.config",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\App.config",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-02-12T01:21:24.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "CitasAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Modelos\\CitasAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Modelos\\CitasAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Modelos\\CitasAD.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Modelos\\CitasAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T01:21:11.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "IListarServiciosCitasLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Citas\\ListarServiciosCitas\\IListarServiciosCitasLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Citas\\ListarServiciosCitas\\IListarServiciosCitasLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Citas\\ListarServiciosCitas\\IListarServiciosCitasLN.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Citas\\ListarServiciosCitas\\IListarServiciosCitasLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T22:34:44.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "ListarCitasLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Citas\\ListarCitas\\ListarCitasLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.LogicaDeNegocio\\Citas\\ListarCitas\\ListarCitasLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Citas\\ListarCitas\\ListarCitasLN.cs",
+              "RelativeToolTip": "CasoPractico1.LogicaDeNegocio\\Citas\\ListarCitas\\ListarCitasLN.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T22:34:44.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "ListarServiciosCitasLN.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Citas\\ListarServiciosCitas\\ListarServiciosCitasLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.LogicaDeNegocio\\Citas\\ListarServiciosCitas\\ListarServiciosCitasLN.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Citas\\ListarServiciosCitas\\ListarServiciosCitasLN.cs",
+              "RelativeToolTip": "CasoPractico1.LogicaDeNegocio\\Citas\\ListarServiciosCitas\\ListarServiciosCitasLN.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T22:34:44.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "ServiciosAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Modelos\\ServiciosAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Modelos\\ServiciosAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Modelos\\ServiciosAD.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Modelos\\ServiciosAD.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwC0AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T22:34:42.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "ObtenerServiciosPorIdAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Servicios\\ObtenerServiciosPorId\\ObtenerServiciosPorIdAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Servicios\\ObtenerServiciosPorId\\ObtenerServiciosPorIdAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Servicios\\ObtenerServiciosPorId\\ObtenerServiciosPorIdAD.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Servicios\\ObtenerServiciosPorId\\ObtenerServiciosPorIdAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T22:34:44.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "ActualizarServiciosAD.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Servicios\\ActualizarServicios\\ActualizarServiciosAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Servicios\\ActualizarServicios\\ActualizarServiciosAD.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Servicios\\ActualizarServicios\\ActualizarServiciosAD.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Servicios\\ActualizarServicios\\ActualizarServiciosAD.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T22:34:44.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Global.asax.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Global.asax.cs",
+              "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Global.asax.cs",
+              "RelativeToolTip": "CasoPractico1.UI\\Global.asax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2026-02-08T22:34:44.433Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

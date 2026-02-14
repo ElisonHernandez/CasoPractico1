@@ -1,0 +1,33 @@
+@model CasoPractico1.Abstracciones.ModelosParaUI.EspecialidadesDTO
+
+@{
+	ViewBag.Title = "Eliminar Especialidad";
+}
+
+<h2>Eliminar Especialidad</h2>
+
+<h3>¿Está seguro que desea eliminar esta especialidad?</h3>
+
+<div>
+	<hr />
+	<dl class="dl-horizontal">
+		<dt>@Html.DisplayNameFor(model => model.Id)</dt>
+		<dd>@Html.DisplayFor(model => model.Id)</dd>
+
+		<dt>@Html.DisplayNameFor(model => model.Nombre)</dt>
+		<dd>@Html.DisplayFor(model => model.Nombre)</dd>
+
+
+	</dl>
+
+	@using (Html.BeginForm("EliminarEspecialidadesConfirmado", "Especialidades", FormMethod.Post))
+	{
+		@Html.AntiForgeryToken()
+		@Html.HiddenFor(model => model.Id)
+
+		<div class="form-actions no-color">
+			<input type="submit" value="Eliminar" class="btn btn-danger" />
+			@Html.ActionLink("Volver al Listado", "ListarEspecialidades", null, new { @class = "btn btn-default" })
+		</div>
+	}
+</div>

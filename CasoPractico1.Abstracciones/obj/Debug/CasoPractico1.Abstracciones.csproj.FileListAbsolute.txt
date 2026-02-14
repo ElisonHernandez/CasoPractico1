@@ -1,0 +1,18 @@
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.Abstracciones\bin\Debug\CPSEBASMADRIZ.Abstracciones.dll
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.Abstracciones\bin\Debug\CPSEBASMADRIZ.Abstracciones.pdb
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.Abstracciones\obj\Debug\CasoPractico1.Abstracciones.csproj.AssemblyReference.cache
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.Abstracciones\obj\Debug\CasoPractico1.Abstracciones.csproj.CoreCompileInputs.cache
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.Abstracciones\obj\Debug\CPSEBASMADRIZ.Abstracciones.dll
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.Abstracciones\obj\Debug\CPSEBASMADRIZ.Abstracciones.pdb
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.Abstracciones\bin\Debug\CPSEBASMADRIZ.Abstracciones.dll
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.Abstracciones\bin\Debug\CPSEBASMADRIZ.Abstracciones.pdb
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.Abstracciones\obj\Debug\CasoPractico1.Abstracciones.csproj.AssemblyReference.cache
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.Abstracciones\obj\Debug\CasoPractico1.Abstracciones.csproj.CoreCompileInputs.cache
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.Abstracciones\obj\Debug\CPSEBASMADRIZ.Abstracciones.dll
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.Abstracciones\obj\Debug\CPSEBASMADRIZ.Abstracciones.pdb
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.Abstracciones\bin\Debug\CPSEBASMADRIZ.Abstracciones.dll
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.Abstracciones\bin\Debug\CPSEBASMADRIZ.Abstracciones.pdb
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.Abstracciones\obj\Debug\CasoPractico1.Abstracciones.csproj.AssemblyReference.cache
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.Abstracciones\obj\Debug\CasoPractico1.Abstracciones.csproj.CoreCompileInputs.cache
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.Abstracciones\obj\Debug\CPSEBASMADRIZ.Abstracciones.dll
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.Abstracciones\obj\Debug\CPSEBASMADRIZ.Abstracciones.pdb

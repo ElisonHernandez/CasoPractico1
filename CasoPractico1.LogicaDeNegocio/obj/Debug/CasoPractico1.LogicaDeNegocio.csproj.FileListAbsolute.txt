@@ -1,0 +1,42 @@
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.LogicaDeNegocio\bin\Debug\CPSEBASMADRIZ.LogicaDeNegocio.dll
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.LogicaDeNegocio\bin\Debug\CPSEBASMADRIZ.LogicaDeNegocio.pdb
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.LogicaDeNegocio\bin\Debug\CPSEBASMADRIZ.Abstracciones.dll
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.LogicaDeNegocio\bin\Debug\CPSEBASMADRIZ.AccesoADatos.dll
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.LogicaDeNegocio\bin\Debug\EntityFramework.dll
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.LogicaDeNegocio\bin\Debug\CPSEBASMADRIZ.Abstracciones.pdb
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.LogicaDeNegocio\bin\Debug\CPSEBASMADRIZ.AccesoADatos.pdb
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.LogicaDeNegocio\bin\Debug\CPSEBASMADRIZ.AccesoADatos.dll.config
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.LogicaDeNegocio\bin\Debug\EntityFramework.xml
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.LogicaDeNegocio\obj\Debug\CasoPractico1.LogicaDeNegocio.csproj.AssemblyReference.cache
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.LogicaDeNegocio\obj\Debug\CasoPractico1.LogicaDeNegocio.csproj.CoreCompileInputs.cache
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.LogicaDeNegocio\obj\Debug\CasoPrac.A85FECB6.Up2Date
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.LogicaDeNegocio\obj\Debug\CPSEBASMADRIZ.LogicaDeNegocio.dll
+C:\Users\rjosu\CasoPractico1\CPSEBASMADRIZ\CasoPractico1.LogicaDeNegocio\obj\Debug\CPSEBASMADRIZ.LogicaDeNegocio.pdb
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\bin\Debug\CPSEBASMADRIZ.LogicaDeNegocio.dll
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\bin\Debug\CPSEBASMADRIZ.LogicaDeNegocio.pdb
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\bin\Debug\CPSEBASMADRIZ.Abstracciones.dll
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\bin\Debug\CPSEBASMADRIZ.AccesoADatos.dll
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\bin\Debug\EntityFramework.dll
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\bin\Debug\CPSEBASMADRIZ.Abstracciones.pdb
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\bin\Debug\CPSEBASMADRIZ.AccesoADatos.pdb
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\bin\Debug\CPSEBASMADRIZ.AccesoADatos.dll.config
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\bin\Debug\EntityFramework.xml
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\obj\Debug\CasoPractico1.LogicaDeNegocio.csproj.AssemblyReference.cache
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\obj\Debug\CasoPractico1.LogicaDeNegocio.csproj.CoreCompileInputs.cache
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\obj\Debug\CasoPrac.A85FECB6.Up2Date
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\obj\Debug\CPSEBASMADRIZ.LogicaDeNegocio.dll
+C:\Users\raulm\Downloads\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\obj\Debug\CPSEBASMADRIZ.LogicaDeNegocio.pdb
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\bin\Debug\CPSEBASMADRIZ.LogicaDeNegocio.dll
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\bin\Debug\CPSEBASMADRIZ.LogicaDeNegocio.pdb
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\bin\Debug\CPSEBASMADRIZ.Abstracciones.dll
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\bin\Debug\CPSEBASMADRIZ.AccesoADatos.dll
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\bin\Debug\EntityFramework.dll
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\bin\Debug\CPSEBASMADRIZ.Abstracciones.pdb
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\bin\Debug\CPSEBASMADRIZ.AccesoADatos.pdb
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\bin\Debug\CPSEBASMADRIZ.AccesoADatos.dll.config
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\bin\Debug\EntityFramework.xml
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\obj\Debug\CasoPractico1.LogicaDeNegocio.csproj.AssemblyReference.cache
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\obj\Debug\CasoPractico1.LogicaDeNegocio.csproj.CoreCompileInputs.cache
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\obj\Debug\CasoPrac.A85FECB6.Up2Date
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\obj\Debug\CPSEBASMADRIZ.LogicaDeNegocio.dll
+C:\Users\eliso\Desktop\cursos cuatri 1\CasoPractico1\CasoPractico1\CasoPractico1.LogicaDeNegocio\obj\Debug\CPSEBASMADRIZ.LogicaDeNegocio.pdb

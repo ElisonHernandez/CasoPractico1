@@ -1,0 +1,326 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|c:\\users\\raulm\\downloads\\casopractico1\\casopractico1\\casopractico1.accesoadatos\\contexto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\contexto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|c:\\users\\raulm\\downloads\\casopractico1\\casopractico1\\casopractico1.accesoadatos\\citas\\crearcitas\\crearcitasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\citas\\crearcitas\\crearcitasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|c:\\users\\raulm\\downloads\\casopractico1\\casopractico1\\casopractico1.accesoadatos\\modelos\\serviciosad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\modelos\\serviciosad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|c:\\users\\raulm\\downloads\\casopractico1\\casopractico1\\casopractico1.ui\\controllers\\citascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\controllers\\citascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|c:\\users\\raulm\\downloads\\casopractico1\\casopractico1\\casopractico1.abstracciones\\logicadenegocio\\citas\\crearcitas\\icrearcitasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\logicadenegocio\\citas\\crearcitas\\icrearcitasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|c:\\users\\raulm\\downloads\\casopractico1\\casopractico1\\casopractico1.accesoadatos\\citas\\listarcitas\\listarcitasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\citas\\listarcitas\\listarcitasad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|c:\\users\\raulm\\downloads\\casopractico1\\casopractico1\\casopractico1.abstracciones\\logicadenegocio\\citas\\listarservicioscitas\\ilistarservicioscitasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\logicadenegocio\\citas\\listarservicioscitas\\ilistarservicioscitasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|c:\\users\\raulm\\downloads\\casopractico1\\casopractico1\\casopractico1.accesoadatos\\servicios\\crearservicios\\crearserviciosad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\servicios\\crearservicios\\crearserviciosad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|c:\\users\\raulm\\downloads\\casopractico1\\casopractico1\\casopractico1.accesoadatos\\servicios\\obtenerserviciosporid\\obtenerserviciosporidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\servicios\\obtenerserviciosporid\\obtenerserviciosporidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|c:\\users\\raulm\\downloads\\casopractico1\\casopractico1\\casopractico1.accesoadatos\\servicios\\actualizarservicios\\actualizarserviciosad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\servicios\\actualizarservicios\\actualizarserviciosad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|c:\\users\\raulm\\downloads\\casopractico1\\casopractico1\\casopractico1.logicadenegocio\\citas\\listarcitas\\listarcitasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|solutionrelative:casopractico1.logicadenegocio\\citas\\listarcitas\\listarcitasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|c:\\users\\raulm\\downloads\\casopractico1\\casopractico1\\casopractico1.abstracciones\\logicadenegocio\\citas\\listarcitas\\ilistarcitasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\logicadenegocio\\citas\\listarcitas\\ilistarcitasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|c:\\users\\raulm\\downloads\\casopractico1\\casopractico1\\casopractico1.ui\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|c:\\users\\raulm\\downloads\\casopractico1\\casopractico1\\casopractico1.ui\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|c:\\users\\raulm\\downloads\\casopractico1\\casopractico1\\casopractico1.ui\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|c:\\users\\raulm\\downloads\\casopractico1\\casopractico1\\casopractico1.ui\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|c:\\users\\raulm\\downloads\\casopractico1\\casopractico1\\casopractico1.ui\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{3DE4B1D5-8EAE-4DE2-BD79-480691954D59}|CasoPractico1.UI\\CasoPractico1.UI.csproj|solutionrelative:casopractico1.ui\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|c:\\users\\raulm\\downloads\\casopractico1\\casopractico1\\casopractico1.logicadenegocio\\citas\\listarservicioscitas\\listarservicioscitasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509B1D30-F03D-4060-9B4A-7E810E2ED619}|CasoPractico1.LogicaDeNegocio\\CasoPractico1.LogicaDeNegocio.csproj|solutionrelative:casopractico1.logicadenegocio\\citas\\listarservicioscitas\\listarservicioscitasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ServiciosAD.cs",
+              "DocumentMoniker": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Modelos\\ServiciosAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Modelos\\ServiciosAD.cs",
+              "ToolTip": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Modelos\\ServiciosAD.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Modelos\\ServiciosAD.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwC0AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T01:22:21.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ICrearCitasLN.cs",
+              "DocumentMoniker": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Citas\\CrearCitas\\ICrearCitasLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Citas\\CrearCitas\\ICrearCitasLN.cs",
+              "ToolTip": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Citas\\CrearCitas\\ICrearCitasLN.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Citas\\CrearCitas\\ICrearCitasLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T01:19:40.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CrearCitasAD.cs",
+              "DocumentMoniker": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Citas\\CrearCitas\\CrearCitasAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Citas\\CrearCitas\\CrearCitasAD.cs",
+              "ToolTip": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Citas\\CrearCitas\\CrearCitasAD.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Citas\\CrearCitas\\CrearCitasAD.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T01:05:33.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CitasController.cs",
+              "DocumentMoniker": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Controllers\\CitasController.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Controllers\\CitasController.cs",
+              "ToolTip": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Controllers\\CitasController.cs",
+              "RelativeToolTip": "CasoPractico1.UI\\Controllers\\CitasController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAA1wBcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T23:02:19.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Contexto.cs",
+              "DocumentMoniker": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Contexto.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Contexto.cs",
+              "ToolTip": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Contexto.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Contexto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T23:04:59.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CrearServiciosAD.cs",
+              "DocumentMoniker": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Servicios\\CrearServicios\\CrearServiciosAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Servicios\\CrearServicios\\CrearServiciosAD.cs",
+              "ToolTip": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Servicios\\CrearServicios\\CrearServiciosAD.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Servicios\\CrearServicios\\CrearServiciosAD.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T23:05:46.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ObtenerServiciosPorIdAD.cs",
+              "DocumentMoniker": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Servicios\\ObtenerServiciosPorId\\ObtenerServiciosPorIdAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Servicios\\ObtenerServiciosPorId\\ObtenerServiciosPorIdAD.cs",
+              "ToolTip": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Servicios\\ObtenerServiciosPorId\\ObtenerServiciosPorIdAD.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Servicios\\ObtenerServiciosPorId\\ObtenerServiciosPorIdAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T23:06:12.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ActualizarServiciosAD.cs",
+              "DocumentMoniker": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Servicios\\ActualizarServicios\\ActualizarServiciosAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Servicios\\ActualizarServicios\\ActualizarServiciosAD.cs",
+              "ToolTip": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Servicios\\ActualizarServicios\\ActualizarServiciosAD.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Servicios\\ActualizarServicios\\ActualizarServiciosAD.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T23:05:27.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ListarCitasAD.cs",
+              "DocumentMoniker": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Citas\\ListarCitas\\ListarCitasAD.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Citas\\ListarCitas\\ListarCitasAD.cs",
+              "ToolTip": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Citas\\ListarCitas\\ListarCitasAD.cs",
+              "RelativeToolTip": "CasoPractico1.AccesoADatos\\Citas\\ListarCitas\\ListarCitasAD.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAewB4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T23:04:14.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ListarCitasLN.cs",
+              "DocumentMoniker": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Citas\\ListarCitas\\ListarCitasLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.LogicaDeNegocio\\Citas\\ListarCitas\\ListarCitasLN.cs",
+              "ToolTip": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Citas\\ListarCitas\\ListarCitasLN.cs",
+              "RelativeToolTip": "CasoPractico1.LogicaDeNegocio\\Citas\\ListarCitas\\ListarCitasLN.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T23:04:00.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IListarServiciosCitasLN.cs",
+              "DocumentMoniker": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Citas\\ListarServiciosCitas\\IListarServiciosCitasLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Citas\\ListarServiciosCitas\\IListarServiciosCitasLN.cs",
+              "ToolTip": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Citas\\ListarServiciosCitas\\IListarServiciosCitasLN.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Citas\\ListarServiciosCitas\\IListarServiciosCitasLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T23:03:17.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IListarCitasLN.cs",
+              "DocumentMoniker": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Citas\\ListarCitas\\IListarCitasLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Citas\\ListarCitas\\IListarCitasLN.cs",
+              "ToolTip": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Citas\\ListarCitas\\IListarCitasLN.cs",
+              "RelativeToolTip": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Citas\\ListarCitas\\IListarCitasLN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T23:03:35.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BundleConfig.cs",
+              "DocumentMoniker": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\App_Start\\BundleConfig.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\App_Start\\BundleConfig.cs",
+              "ToolTip": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\App_Start\\BundleConfig.cs",
+              "RelativeToolTip": "CasoPractico1.UI\\App_Start\\BundleConfig.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T23:02:53.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FilterConfig.cs",
+              "DocumentMoniker": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\App_Start\\FilterConfig.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\App_Start\\FilterConfig.cs",
+              "ToolTip": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\App_Start\\FilterConfig.cs",
+              "RelativeToolTip": "CasoPractico1.UI\\App_Start\\FilterConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T23:02:52.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\App_Start\\RouteConfig.cs",
+              "ToolTip": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "CasoPractico1.UI\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T23:02:47.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Global.asax.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Global.asax.cs",
+              "ToolTip": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Global.asax.cs",
+              "RelativeToolTip": "CasoPractico1.UI\\Global.asax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T23:02:36.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Web.config",
+              "RelativeDocumentMoniker": "CasoPractico1.UI\\Web.config",
+              "ToolTip": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.UI\\Web.config",
+              "RelativeToolTip": "CasoPractico1.UI\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-02-04T22:57:36.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ListarServiciosCitasLN.cs",
+              "DocumentMoniker": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Citas\\ListarServiciosCitas\\ListarServiciosCitasLN.cs",
+              "RelativeDocumentMoniker": "CasoPractico1.LogicaDeNegocio\\Citas\\ListarServiciosCitas\\ListarServiciosCitasLN.cs",
+              "ToolTip": "C:\\Users\\raulm\\Downloads\\CasoPractico1\\CasoPractico1\\CasoPractico1.LogicaDeNegocio\\Citas\\ListarServiciosCitas\\ListarServiciosCitasLN.cs",
+              "RelativeToolTip": "CasoPractico1.LogicaDeNegocio\\Citas\\ListarServiciosCitas\\ListarServiciosCitasLN.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T17:04:34.341Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+@model CasoPractico1.Abstracciones.ModelosParaUI.EspecialidadesDTO
+
+@{
+	ViewBag.Title = "Detalles de Especialidad";
+}
+
+<h2>Detalles de la Especialidad</h2>
+
+<div>
+	<hr />
+	<dl class="dl-horizontal">
+		<dt>@Html.DisplayNameFor(model => model.Id)</dt>
+		<dd>@Html.DisplayFor(model => model.Id)</dd>
+
+		<dt>@Html.DisplayNameFor(model => model.Nombre)</dt>
+		<dd>@Html.DisplayFor(model => model.Nombre)</dd>
+
+	
+	</dl>
+</div>
+
+<p>
+	@Html.ActionLink("Editar", "EditarEspecialidades", new { id = Model.Id }, new { @class = "btn btn-warning" })
+	@Html.ActionLink("Volver al Listado", "ListarEspecialidades", null, new { @class = "btn btn-default" })
+</p>

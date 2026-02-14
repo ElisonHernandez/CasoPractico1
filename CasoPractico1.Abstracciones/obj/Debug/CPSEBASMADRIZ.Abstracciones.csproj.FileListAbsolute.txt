@@ -1,0 +1,12 @@
+C:\Users\Laboratorios\source\repos\CPSEBASMADRIZ\CPSEBASMADRIZ.Abstracciones\bin\Debug\CPSEBASMADRIZ.Abstracciones.dll
+C:\Users\Laboratorios\source\repos\CPSEBASMADRIZ\CPSEBASMADRIZ.Abstracciones\bin\Debug\CPSEBASMADRIZ.Abstracciones.pdb
+C:\Users\Laboratorios\source\repos\CPSEBASMADRIZ\CPSEBASMADRIZ.Abstracciones\obj\Debug\CPSEBASMADRIZ.Abstracciones.csproj.AssemblyReference.cache
+C:\Users\Laboratorios\source\repos\CPSEBASMADRIZ\CPSEBASMADRIZ.Abstracciones\obj\Debug\CPSEBASMADRIZ.Abstracciones.csproj.CoreCompileInputs.cache
+C:\Users\Laboratorios\source\repos\CPSEBASMADRIZ\CPSEBASMADRIZ.Abstracciones\obj\Debug\CPSEBASMADRIZ.Abstracciones.dll
+C:\Users\Laboratorios\source\repos\CPSEBASMADRIZ\CPSEBASMADRIZ.Abstracciones\obj\Debug\CPSEBASMADRIZ.Abstracciones.pdb
+C:\Users\sbstn\Downloads\CPSEBASMADRIZ\CPSEBASMADRIZ\CPSEBASMADRIZ.Abstracciones\bin\Debug\CPSEBASMADRIZ.Abstracciones.dll
+C:\Users\sbstn\Downloads\CPSEBASMADRIZ\CPSEBASMADRIZ\CPSEBASMADRIZ.Abstracciones\bin\Debug\CPSEBASMADRIZ.Abstracciones.pdb
+C:\Users\sbstn\Downloads\CPSEBASMADRIZ\CPSEBASMADRIZ\CPSEBASMADRIZ.Abstracciones\obj\Debug\CPSEBASMADRIZ.Abstracciones.csproj.AssemblyReference.cache
+C:\Users\sbstn\Downloads\CPSEBASMADRIZ\CPSEBASMADRIZ\CPSEBASMADRIZ.Abstracciones\obj\Debug\CPSEBASMADRIZ.Abstracciones.csproj.CoreCompileInputs.cache
+C:\Users\sbstn\Downloads\CPSEBASMADRIZ\CPSEBASMADRIZ\CPSEBASMADRIZ.Abstracciones\obj\Debug\CPSEBASMADRIZ.Abstracciones.dll
+C:\Users\sbstn\Downloads\CPSEBASMADRIZ\CPSEBASMADRIZ\CPSEBASMADRIZ.Abstracciones\obj\Debug\CPSEBASMADRIZ.Abstracciones.pdb

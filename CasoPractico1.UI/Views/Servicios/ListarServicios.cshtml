@@ -1,0 +1,135 @@
+﻿@model IEnumerable<CasoPractico1.Abstracciones.ModelosParaUI.ServiciosDTO>
+
+@{
+	ViewBag.Title = "ListarServicios";
+}
+
+<h2>ListarServicios</h2>
+
+<p>
+	@Html.ActionLink("Create New", "CrearServicios")
+</p>
+<table class="table">
+	<tr>
+		<th>
+			@Html.DisplayNameFor(model => model.Nombre)
+		</th>
+		<th>
+			@Html.DisplayNameFor(model => model.Descripcion)
+		</th>
+		<th>
+			@Html.DisplayNameFor(model => model.Monto)
+		</th>
+		<th>
+			@Html.DisplayNameFor(model => model.IVA)
+		</th>
+		<th>
+			@Html.DisplayNameFor(model => model.Especialidad)
+		</th>
+		<th>
+			@Html.DisplayNameFor(model => model.Especialista)
+		</th>
+		<th>
+			@Html.DisplayNameFor(model => model.Clinica)
+		</th>
+
+		<th>
+			@Html.DisplayNameFor(model => model.Estado)
+		</th>
+		<th></th>
+	</tr>
+
+	@foreach (var item in Model)
+	{
+		<tr>
+			<td>
+				@Html.DisplayFor(modelItem => item.Nombre)
+			</td>
+			<td>
+				@Html.DisplayFor(modelItem => item.Descripcion)
+			</td>
+			<td>
+				@Html.DisplayFor(modelItem => item.Monto)
+			</td>
+			<td>
+				@Html.DisplayFor(modelItem => item.IVA)
+			</td>
+			<td>
+				@{
+
+					if (item.Especialidad == 1)
+					{
+						<text>Medicina General</text>
+					}
+					else if (item.Especialidad == 2)
+					{
+						<text>Imagenología</text>
+					}
+					else if (item.Especialidad == 3)
+					{
+						<text>Microbiología</text>
+					}
+					else if (item.Especialidad > 0 && ViewBag.Especialidades != null)
+					{
+						// se hizo para buscar las especialidades en la db
+						var especialidades = (List<CasoPractico1.Abstracciones.ModelosParaUI.EspecialidadesDTO>)ViewBag.Especialidades;
+						var especialidad = especialidades.FirstOrDefault(e => e.Id == item.Especialidad);
+						if (especialidad != null)
+						{
+							@especialidad.Nombre
+						}
+						else
+						{
+							<text>Sin especialidad</text>
+						}
+					}
+					else
+					{
+						<text>Sin especialidad</text>
+					}
+				}
+			</td>
+			<td>
+				@Html.DisplayFor(modelItem => item.Especialista)
+			</td>
+			<td>
+				@{
+					// Convertir string a int ya que Clinica almacena el ID como texto
+					// Buscar el nombre de la clínica en la base de datos
+					int clinicaId = 0;
+					if (!string.IsNullOrEmpty(item.Clinica) && int.TryParse(item.Clinica, out clinicaId) && ViewBag.Clinicas != null)
+					{
+						var clinicas = (List<CasoPractico1.Abstracciones.ModelosParaUI.ClinicasDTO>)ViewBag.Clinicas;
+						var clinica = clinicas.FirstOrDefault(c => c.Id == clinicaId);
+						if (clinica != null)
+						{
+							@clinica.Nombre
+						}
+						else
+						{
+							@item.Clinica
+						}
+					}
+					else
+					{
+						@item.Clinica
+					}
+				}
+			</td>
+
+			<td>
+				@Html.DisplayFor(modelItem => item.Estado)
+			</td>
+			<td>
+				@Html.ActionLink("Edit", "EditarServicios", new { id = item.Id }) |
+				@Html.ActionLink("Ver citas", "ListarCitas", new { id = item.Id }) |
+
+
+
+
+
+			</td>
+		</tr>
+	}
+
+</table>
