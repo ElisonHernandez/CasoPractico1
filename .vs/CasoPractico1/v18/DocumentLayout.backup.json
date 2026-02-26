@@ -3,7 +3,11 @@
   "WorkspaceRootPath": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|c:\\users\\eliso\\desktop\\cursos cuatri 1\\casopractico1\\casopractico1\\casopractico1.accesoadatos\\contexto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|c:\\users\\eliso\\desktop\\cursos cuatri 1\\casopractico1\\casopractico1\\casopractico1.abstracciones\\logicadenegocio\\servicios\\obtenerserviciosporid\\iobtenerserviciosporidln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\logicadenegocio\\servicios\\obtenerserviciosporid\\iobtenerserviciosporidln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.accesoadatos\\contexto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9A95A6C5-7FF9-419A-AC21-AE5CAB028295}|CasoPractico1.AccesoADatos\\CasoPractico1.AccesoADatos.csproj|solutionrelative:casopractico1.accesoadatos\\contexto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -25,10 +29,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\logicadenegocio\\citas\\crearcitas\\icrearcitasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\logicadenegocio\\citas\\crearcitas\\icrearcitasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\logicadenegocio\\servicios\\obtenerserviciosporid\\iobtenerserviciosporidln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|solutionrelative:casopractico1.abstracciones\\logicadenegocio\\servicios\\obtenerserviciosporid\\iobtenerserviciosporidln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{62C397FA-4916-42DA-8D5D-A9A5B100EB60}|CasoPractico1.Abstracciones\\CasoPractico1.Abstracciones.csproj|C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\casopractico1.abstracciones\\logicadenegocio\\clinicas\\crearclinicas\\icrearclinicasln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -418,7 +418,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -426,7 +426,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "BuscarCitaDTO.cs",
               "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\ModelosParaUI\\BuscarCitaDTO.cs",
               "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\ModelosParaUI\\BuscarCitaDTO.cs",
@@ -438,19 +438,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 0,
               "Title": "IObtenerServiciosPorIdLN.cs",
               "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Servicios\\ObtenerServiciosPorId\\IObtenerServiciosPorIdLN.cs",
               "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Servicios\\ObtenerServiciosPorId\\IObtenerServiciosPorIdLN.cs",
               "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Servicios\\ObtenerServiciosPorId\\IObtenerServiciosPorIdLN.cs",
               "RelativeToolTip": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Servicios\\ObtenerServiciosPorId\\IObtenerServiciosPorIdLN.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-15T00:26:30.982Z"
+              "WhenOpened": "2026-02-15T00:26:30.982Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "ICrearCitasLN.cs",
               "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\LogicaDeNegocio\\Citas\\CrearCitas\\ICrearCitasLN.cs",
               "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\LogicaDeNegocio\\Citas\\CrearCitas\\ICrearCitasLN.cs",
@@ -462,7 +463,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "ServiciosDTO.cs",
               "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\ModelosParaUI\\ServiciosDTO.cs",
               "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\ModelosParaUI\\ServiciosDTO.cs",
@@ -474,7 +475,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "EspecialidadesDTO.cs",
               "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\ModelosParaUI\\EspecialidadesDTO.cs",
               "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\ModelosParaUI\\EspecialidadesDTO.cs",
@@ -486,16 +487,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Contexto.cs",
               "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Contexto.cs",
               "RelativeDocumentMoniker": "CasoPractico1.AccesoADatos\\Contexto.cs",
               "ToolTip": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.AccesoADatos\\Contexto.cs",
               "RelativeToolTip": "CasoPractico1.AccesoADatos\\Contexto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-08T22:34:43.561Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-08T22:34:43.561Z"
             },
             {
               "$type": "Document",
@@ -511,7 +511,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "ClinicasDTO.cs",
               "DocumentMoniker": "C:\\Users\\eliso\\Desktop\\cursos cuatri 1\\CasoPractico1\\CasoPractico1\\CasoPractico1.Abstracciones\\ModelosParaUI\\ClinicasDTO.cs",
               "RelativeDocumentMoniker": "CasoPractico1.Abstracciones\\ModelosParaUI\\ClinicasDTO.cs",
